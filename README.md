@@ -158,4 +158,4 @@ To add another subject, create a new JSON file in `questions/` using the same fo
 
 ## License
 
-Add a license of your choice (for example, MIT) before publishing.
+FEEL FREE TO USE
